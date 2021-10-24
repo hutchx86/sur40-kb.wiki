@@ -24,3 +24,27 @@ I've tested connecting the VIP to an external PC by hooking up the USB Data line
 I'm not sure why there are two GND lines, one might change it's state on certain conditions, which I have not tested yet. I tested all the pinouts with the VIP powered off, except for 10 White which seems to be the power on sense line. 
 
 ![Image showing the pinouts that connect the Visual Input Processor Board to the internal computer.](https://github.com/hutchx86/sur40-kb/blob/93741891d1c042a63a3f4c645e23776cc695fc43/pictures/pinouts/VIP_PC_pinout.jpg)
+
+To connect the unit's Visual Input Processor to an external computer, simply connect the USB Data lines, as well as a ground line to a sacrificial USB cable. Generally, USB cables use the following color coding: 
+
+Red for VCC
+White for D-
+Green for D+ 
+Black for GND
+
+I've seen some cheap cables that had the colours on the data lines reversed. This will not damage your device, it simply just won't work. 
+Follow this schema to connect the VIP Board to any external PC:
+
+VIP 2 Brown connected to USB cable White
+VIP 3 Red connected to USB cable Green
+VIP 4 Orange connected to USB cable Black.
+
+Before following this, ensure that the cables are following the same colour code as the ones in the picture, otherwise go by pin number. Always double check your wiring to prevent damage. 
+
+Do !!!NOT!!! connect the USB cable red wire anywhere, best just clip it and insulate it. Please only do this if you know what you're doing and insolate each line afterwards.
+
+Then Proceed to connect an HDMI cable to the Internal PC HDMI Port and lead it out of the chassis, together with the USB cable you connected.
+I strongly recommend firmly attaching both cables to the chassis by either gluing them in with electrical tape or any other method, to prevent damage to any internal ports should one of the cables get accidentally pulled. Keep in mind that the SUR40 will NOT be able to output audio this way, as the VIP board expects a Digital SPDIF audio signal on the HDMI CEC pin, which is not according to the HDMI standard.
+
+Once you connect the VIP Board to an external PC this way, you won't be able to "properly" shut it down anymore, as the VIP Board can't sense the internal PC anymore. You'll have to disconnect it from mains power, as powering it off by holding the main power button causes it to not power on again unless power cycled. A minor inconvenience in order to be able to replace the ancient internal PC, if you ask me. 
+
