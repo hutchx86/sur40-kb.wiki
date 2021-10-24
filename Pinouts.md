@@ -2,6 +2,12 @@
 
 This page aims to document as many of the pinouts in the SUR40 unit as possible. 
 
+## Genera VIP overview
+
+Here's a general overview of the VIP Board with its different (so far identified) interfaces and components documented.
+
+![Image showing a general overview of the Visual Input Processor board with all so far identified interfaces and components](https://github.com/hutchx86/sur40-kb/blob/066ac66d9e029af2a21fac46009a2e12cc4bbf7e/pictures/pinouts/VIP_general_overview.jpg)
+
 ## Visual Input Processor Board pinouts
 
 ### FPGA SPI Flash pinout:
