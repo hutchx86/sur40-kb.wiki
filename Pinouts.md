@@ -25,6 +25,8 @@ I'm not sure why there are two GND lines, one might change it's state on certain
 
 ![Image showing the pinouts that connect the Visual Input Processor Board to the internal computer.](https://github.com/hutchx86/sur40-kb/blob/93741891d1c042a63a3f4c645e23776cc695fc43/pictures/pinouts/VIP_PC_pinout.jpg)
 
+### Wiring the SUR40 up to an external PC
+
 To connect the unit's Visual Input Processor to an external computer, simply connect the USB Data lines, as well as a ground line to a sacrificial USB cable. Generally, USB cables use the following color coding: 
 
 Red for VCC
