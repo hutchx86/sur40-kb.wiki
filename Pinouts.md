@@ -9,7 +9,7 @@ This page aims to document as many of the pinouts in the SUR40 unit as possible.
 This flash chip holds the FPGA Bitstream, as well as calibration data for touch input. It is a 16-pin package. 
 This particular one is 64Mbit/8MB.
 
-![Image showing the pinouts needed to dump/erase/flash the integrated SPI flash chip that holds the FPGA bitstream as well as calibration data.](https://github.com/hutchx86/sur40-kb/blob/136d493c2077db23198c42ce8b4804bc596d72f6/pictures/pinouts/IMG_0549.JPG)
+![Image showing the pinouts needed to dump/erase/flash the integrated SPI flash chip that holds the FPGA bitstream as well as calibration data.](https://github.com/hutchx86/sur40-kb/blob/103cae3abb0491c95d3c403635210f13bbd031f4/pictures/pinouts/VIP_SPI_header_pinout.jpg)
 
 ### VIP_Board connection to the internal PC:
 
@@ -17,4 +17,4 @@ This internal cable connects the Visual Input Processor Board to the internal co
 I've tested connecting the VIP to an external PC by hooking up the USB Data lines as well as one of the ground lines (tested with 4 Orange).
 I'm not sure why there are two GND lines, one might change it's state on certain conditions, which I have not tested yet. I tested all the pinouts with the VIP powered off, except for 10 White which seems to be the power on sense line. 
 
-![Image showing the pinouts that connect the Visual Input Processor Board to the internal computer.](https://github.com/hutchx86/sur40-kb/blob/e2fb47df46f3bc8bd7b4a006fc1b616dc8cc041e/pictures/pinouts/IMG_0481.JPG)
+![Image showing the pinouts that connect the Visual Input Processor Board to the internal computer.](https://github.com/hutchx86/sur40-kb/blob/93741891d1c042a63a3f4c645e23776cc695fc43/pictures/pinouts/VIP_PC_pinout.jpg)
