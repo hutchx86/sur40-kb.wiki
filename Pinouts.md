@@ -1,13 +1,17 @@
-Welcome to the sur40-kb wiki!
+# SUR40 Pinouts
 
-FPGA SPI Flash pinout:
+This page aims to document as many of the pinouts in the SUR40 unit as possible. 
+
+## Visual Input Processor Board pinouts
+
+### FPGA SPI Flash pinout:
 
 This flash chip holds the FPGA Bitstream, as well as calibration data for touch input. It is a 16-pin package. 
 This particular one is 64Mbit/8MB.
 
 ![Image showing the pinouts needed to dump/erase/flash the integrated SPI flash chip that holds the FPGA bitstream as well as calibration data.](https://github.com/hutchx86/sur40-kb/blob/136d493c2077db23198c42ce8b4804bc596d72f6/pictures/pinouts/IMG_0549.JPG)
 
-VIP_Board connection to the internal PC:
+### VIP_Board connection to the internal PC:
 
 This internal cable connects the Visual Input Processor Board to the internal computer in the SUR40 unit. 
 I've tested connecting the VIP to an external PC by hooking up the USB Data lines as well as one of the ground lines (tested with 4 Orange).
