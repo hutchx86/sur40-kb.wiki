@@ -5,7 +5,7 @@ Here we aim to collect and document as much information on the SUR40 platform as
 
 Happy tinkering!
 
-## Sections:
+## Sections
 
 ### Pinouts:
 https://github.com/hutchx86/sur40-kb/wiki/Pinouts
