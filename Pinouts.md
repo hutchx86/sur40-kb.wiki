@@ -2,7 +2,7 @@
 
 This page aims to document as many of the pinouts in the SUR40 unit as possible. 
 
-## Genera VIP overview
+## General VIP overview
 
 Here's a general overview of the VIP Board with its different (so far identified) interfaces and components documented.
 
