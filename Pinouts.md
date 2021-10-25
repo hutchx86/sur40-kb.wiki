@@ -29,17 +29,17 @@ I'm not sure why there are two GND lines, one might change it's state on certain
 
 To connect the unit's Visual Input Processor to an external computer, simply connect the USB Data lines, as well as a ground line to a sacrificial USB cable. Generally, USB cables use the following color coding: 
 
-Red for VCC \
-White for D- \
-Green for D+ \
-Black for GND \
+* Red for VCC \
+* White for D- \
+* Green for D+ \
+* Black for GND 
 
 I've seen some cheap cables that had the colours on the data lines reversed. This will not damage your device, it simply just won't work. 
 Follow this schema to connect the VIP Board to any external PC:
 
-VIP 2 Brown connected to USB cable White \
-VIP 3 Red connected to USB cable Green \
-VIP 4 Orange connected to USB cable Black \
+* VIP 2 Brown connected to USB cable White \
+* VIP 3 Red connected to USB cable Green \
+* VIP 4 Orange connected to USB cable Black 
 
 Before following this, ensure that the cables are following the same colour code as the ones in the picture, otherwise go by pin number. Always double check your wiring to prevent damage. 
 
