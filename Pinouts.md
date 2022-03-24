@@ -50,3 +50,5 @@ I strongly recommend firmly attaching both cables to the chassis by either gluin
 
 Once you connect the VIP Board to an external PC this way, you won't be able to "properly" shut it down anymore, as the VIP Board can't sense the internal PC anymore. You'll have to disconnect it from mains power, as powering it off by holding the main power button causes it to not power on again unless power cycled. A minor inconvenience in order to be able to replace the ancient internal PC, if you ask me. 
 
+
+Notes for later: HDMI Pin 13 (CEC) is used to get audio INTO the VIP board for the speakers, HDMI pin 14 (NC) is used to get audio FROM the VIP board INTO an SPDIF device!
